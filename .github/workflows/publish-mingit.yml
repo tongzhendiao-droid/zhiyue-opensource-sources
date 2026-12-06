@@ -1,0 +1,62 @@
+name: publish-mingit-sources
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['mingit-sources-*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and verify MinGit 2.56.1 x64 GPL/LGPL sources
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, hashlib, json, pathlib, urllib.request, zipfile
+
+          here = pathlib.Path('mingit')
+          audit = json.loads((here / 'audit-x64.json').read_text(encoding='utf-8'))
+          stage = pathlib.Path('/tmp/mingit-sources-stage')
+          sources = stage / 'sources'
+          sources.mkdir(parents=True, exist_ok=True)
+          with zipfile.ZipFile(here / 'notices-x64.zip') as z:
+              z.extractall(stage / 'notices')
+          (stage / 'COMPONENTS.json').write_bytes((here / 'audit-x64.json').read_bytes())
+          (stage / 'README-distribution.md').write_bytes((here / 'README-distribution.md').read_bytes())
+
+          def fetch_one(item):
+              name, entry = item
+              dest = sources / name
+              h = hashlib.sha256()
+              with urllib.request.urlopen(entry['url'], timeout=180) as src, dest.open('wb') as out:
+                  while chunk := src.read(1024 * 1024):
+                      h.update(chunk)
+                      out.write(chunk)
+              if h.hexdigest() != entry['sha256']:
+                  raise RuntimeError(f'{name}: checksum mismatch')
+              return name
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              done = list(pool.map(fetch_one, audit['sources'].items()))
+          print(f'Verified {len(done)} source archives')
+          PY
+          tar -cf /tmp/MinGit-2.56.1-x64-sources.tar -C /tmp/mingit-sources-stage sources notices COMPONENTS.json README-distribution.md
+          ls -lh /tmp/MinGit-2.56.1-x64-sources.tar
+      - name: Publish Public Release mingit-sources-v2.56.1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete mingit-sources-v2.56.1 --yes 2>/dev/null || true
+          gh release create mingit-sources-v2.56.1 \
+            /tmp/MinGit-2.56.1-x64-sources.tar \
+            mingit/audit-x64.json \
+            mingit/notices-x64.zip \
+            --title "MinGit 2.56.1 (Windows x64) GPL/LGPL Corresponding Sources" \
+            --notes "Corresponding source archives for the pinned Git for Windows MinGit 2.56.1 (x64) components shipped with 指月智能 (Zhiyue Workbench) for Windows. Provided in accordance with GPLv2/GPLv3/LGPL source distribution terms. Full manifest and SHA-256 checksums are in \`audit-x64.json\`."

@@ -1,0 +1,1398 @@
+{
+  "upstream": "MinGit-2.56.1-64-bit.zip",
+  "packages": {
+    "bash": {
+      "version": "5.3.015-2",
+      "license": [
+        "GPL"
+      ],
+      "files": [
+        "usr/bin/sh.exe"
+      ],
+      "source": "bash-5.3.015-2.src.tar.gz"
+    },
+    "coreutils": {
+      "version": "8.32-5",
+      "license": [
+        "GPL3"
+      ],
+      "files": [
+        "usr/bin/b2sum.exe",
+        "usr/bin/basename.exe",
+        "usr/bin/basenc.exe",
+        "usr/bin/cat.exe",
+        "usr/bin/comm.exe",
+        "usr/bin/cp.exe",
+        "usr/bin/cut.exe",
+        "usr/bin/date.exe",
+        "usr/bin/dirname.exe",
+        "usr/bin/echo.exe",
+        "usr/bin/env.exe",
+        "usr/bin/expr.exe",
+        "usr/bin/false.exe",
+        "usr/bin/head.exe",
+        "usr/bin/ls.exe",
+        "usr/bin/mkdir.exe",
+        "usr/bin/mktemp.exe",
+        "usr/bin/mv.exe",
+        "usr/bin/pathchk.exe",
+        "usr/bin/printf.exe",
+        "usr/bin/pwd.exe",
+        "usr/bin/readlink.exe",
+        "usr/bin/rm.exe",
+        "usr/bin/rmdir.exe",
+        "usr/bin/sort.exe",
+        "usr/bin/tail.exe",
+        "usr/bin/test.exe",
+        "usr/bin/touch.exe",
+        "usr/bin/tr.exe",
+        "usr/bin/true.exe",
+        "usr/bin/uname.exe",
+        "usr/bin/uniq.exe",
+        "usr/bin/wc.exe"
+      ],
+      "source": "coreutils-8.32-5.src.tar.zst"
+    },
+    "dash": {
+      "version": "0.5.13.5-1",
+      "license": [
+        "spdx:BSD-3-Clause AND GPL-2.0-or-later"
+      ],
+      "files": [
+        "usr/bin/dash.exe"
+      ],
+      "source": "dash-0.5.13.5-1.src.tar.zst"
+    },
+    "diffutils": {
+      "version": "3.12-1",
+      "license": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "usr/bin/cmp.exe",
+        "usr/bin/diff.exe",
+        "usr/bin/diff3.exe",
+        "usr/bin/sdiff.exe"
+      ],
+      "source": "diffutils-3.12-1.src.tar.zst"
+    },
+    "filesystem": {
+      "version": "2026.10.17-1",
+      "license": [
+        "spdx:BSD-3-Clause"
+      ],
+      "files": [
+        "etc/bash.bashrc",
+        "etc/fstab",
+        "etc/msystem",
+        "etc/msystem.d/CLANG64",
+        "etc/msystem.d/CLANGARM64",
+        "etc/msystem.d/MINGW32",
+        "etc/msystem.d/MINGW64",
+        "etc/msystem.d/MSYS",
+        "etc/msystem.d/UCRT64",
+        "etc/nsswitch.conf",
+        "etc/profile",
+        "etc/profile.d/lang.sh"
+      ],
+      "source": "filesystem-2026.10.17-1.src.tar.zst"
+    },
+    "findutils": {
+      "version": "4.11.0-2",
+      "license": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "usr/bin/find.exe",
+        "usr/bin/xargs.exe"
+      ],
+      "source": "findutils-4.11.0-2.src.tar.zst"
+    },
+    "gawk": {
+      "version": "5.4.1-1",
+      "license": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "usr/bin/awk.exe",
+        "usr/bin/gawkbug",
+        "usr/etc/profile.d/gawk.csh",
+        "usr/etc/profile.d/gawk.sh",
+        "usr/share/awk/assert.awk",
+        "usr/share/awk/bits2str.awk",
+        "usr/share/awk/cliff_rand.awk",
+        "usr/share/awk/ctime.awk",
+        "usr/share/awk/ftrans.awk",
+        "usr/share/awk/getopt.awk",
+        "usr/share/awk/gettime.awk",
+        "usr/share/awk/group.awk",
+        "usr/share/awk/have_mpfr.awk",
+        "usr/share/awk/inplace.awk",
+        "usr/share/awk/intdiv0.awk",
+        "usr/share/awk/isnumeric.awk",
+        "usr/share/awk/join.awk",
+        "usr/share/awk/libintl.awk",
+        "usr/share/awk/noassign.awk",
+        "usr/share/awk/ns_passwd.awk",
+        "usr/share/awk/ord.awk",
+        "usr/share/awk/passwd.awk",
+        "usr/share/awk/processarray.awk",
+        "usr/share/awk/quicksort.awk",
+        "usr/share/awk/readable.awk",
+        "usr/share/awk/readfile.awk",
+        "usr/share/awk/rewind.awk",
+        "usr/share/awk/round.awk",
+        "usr/share/awk/shellquote.awk",
+        "usr/share/awk/strtonum.awk",
+        "usr/share/awk/tocsv.awk",
+        "usr/share/awk/walkarray.awk",
+        "usr/share/awk/zerofile.awk"
+      ],
+      "source": "gawk-5.4.1-1.src.tar.zst"
+    },
+    "gcc-libs": {
+      "version": "16.2.0-1",
+      "license": [
+        "spdx:LGPL-2.1-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [
+        "usr/bin/msys-gcc_s-seh-1.dll",
+        "usr/share/licenses/gcc-libs/COPYING.LIB",
+        "usr/share/licenses/gcc-libs/COPYING3",
+        "usr/share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION"
+      ],
+      "source": "gcc-16.2.0-1.src.tar.zst"
+    },
+    "gmp": {
+      "version": "6.3.0-2",
+      "license": [
+        "LGPL3"
+      ],
+      "files": [
+        "usr/bin/msys-gmp-10.dll"
+      ],
+      "source": "gmp-6.3.0-2.src.tar.zst"
+    },
+    "grep": {
+      "version": "1~3.0-7",
+      "license": [
+        "GPL3"
+      ],
+      "files": [
+        "usr/bin/grep.exe"
+      ],
+      "source": "grep-1~3.0-7.src.tar.zst"
+    },
+    "heimdal-libs": {
+      "version": "7.8.0-5",
+      "license": [
+        "custom"
+      ],
+      "files": [
+        "usr/bin/msys-asn1-8.dll",
+        "usr/bin/msys-com_err-1.dll",
+        "usr/bin/msys-gssapi-3.dll",
+        "usr/bin/msys-hcrypto-4.dll",
+        "usr/bin/msys-heimbase-1.dll",
+        "usr/bin/msys-heimntlm-0.dll",
+        "usr/bin/msys-hx509-5.dll",
+        "usr/bin/msys-krb5-26.dll",
+        "usr/bin/msys-roken-18.dll",
+        "usr/bin/msys-wind-0.dll"
+      ],
+      "source": "heimdal-7.8.0-5.src.tar.gz"
+    },
+    "libcbor": {
+      "version": "0.11.0-1",
+      "license": [
+        "MIT"
+      ],
+      "files": [
+        "usr/bin/msys-cbor-0.11.dll"
+      ],
+      "source": "libcbor-0.11.0-1.src.tar.gz"
+    },
+    "libfido2": {
+      "version": "1.15.0-1",
+      "license": [
+        "BSD-2-Clause"
+      ],
+      "files": [
+        "usr/bin/msys-fido2-1.dll"
+      ],
+      "source": "libfido2-1.15.0-1.src.tar.gz"
+    },
+    "libiconv": {
+      "version": "1.19-1",
+      "license": [
+        "LGPL"
+      ],
+      "files": [
+        "usr/bin/msys-iconv-2.dll"
+      ],
+      "source": "libiconv-1.19-1.src.tar.zst"
+    },
+    "libintl": {
+      "version": "0.22.5-1",
+      "license": [
+        "GPL"
+      ],
+      "files": [
+        "usr/bin/msys-intl-8.dll"
+      ],
+      "source": "gettext-0.22.5-1.src.tar.zst"
+    },
+    "libopenssl": {
+      "version": "3.5.9-1",
+      "license": [
+        "spdx:Apache-2.0"
+      ],
+      "files": [
+        "usr/bin/msys-crypto-3.dll",
+        "usr/share/licenses/libopenssl/LICENSE.txt"
+      ],
+      "source": "openssl-3.5.9-1.src.tar.gz"
+    },
+    "libpcre": {
+      "version": "8.45-5",
+      "license": [
+        "BSD"
+      ],
+      "files": [
+        "usr/bin/msys-pcre-1.dll"
+      ],
+      "source": "pcre-8.45-5.src.tar.zst"
+    },
+    "libreadline": {
+      "version": "8.3.006-1",
+      "license": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "usr/bin/msys-readline8.dll"
+      ],
+      "source": "readline-8.3.006-1.src.tar.zst"
+    },
+    "libsqlite": {
+      "version": "3.54.0-1",
+      "license": [
+        "spdx:LicenseRef-Sqlite"
+      ],
+      "files": [
+        "usr/bin/msys-sqlite3-0.dll",
+        "usr/share/licenses/libsqlite/LICENSE"
+      ],
+      "source": "sqlite-3.54.0-1.src.tar.zst"
+    },
+    "libxcrypt": {
+      "version": "4.5.2-1",
+      "license": [
+        "spdx:LGPL-2.1-or-later"
+      ],
+      "files": [
+        "usr/bin/msys-crypt-2.dll"
+      ],
+      "source": "libxcrypt-4.5.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-brotli": {
+      "version": "1.2.1-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/brotli.exe",
+        "ucrt64/bin/libbrotlicommon.dll",
+        "ucrt64/bin/libbrotlidec.dll",
+        "ucrt64/bin/libbrotlienc.dll",
+        "ucrt64/share/licenses/brotli/LICENSE"
+      ],
+      "source": "mingw-w64-brotli-1.2.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-ca-certificates": {
+      "version": "20260816-3",
+      "license": [
+        "MPL",
+        "GPL"
+      ],
+      "files": [
+        "ucrt64/etc/ssl/cert.pem",
+        "ucrt64/etc/ssl/certs/ca-bundle.crt",
+        "ucrt64/etc/ssl/certs/ca-bundle.trust.crt"
+      ],
+      "source": "mingw-w64-ca-certificates-20260816-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-cc-libs": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-curl-openssl-alternate": {
+      "version": "8.23.0-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/libcurl-openssl-4.dll"
+      ],
+      "source": "mingw-w64-curl-8.23.0-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-curl-winssl": {
+      "version": "8.23.0-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/libcurl-4.dll",
+        "ucrt64/bin/wcurl",
+        "ucrt64/share/licenses/curl/LICENSE"
+      ],
+      "source": "mingw-w64-curl-8.23.0-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-docx2txt-rs": {
+      "version": "0.2.0-1",
+      "license": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/docx-strip-pii.exe",
+        "ucrt64/bin/docx2txt.exe",
+        "ucrt64/share/licenses/docx2txt-rs/COPYING"
+      ],
+      "source": "mingw-w64-docx2txt-rs-0.2.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-expat": {
+      "version": "2.9.0-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/libexpat-1.dll",
+        "ucrt64/share/doc/expat/AUTHORS",
+        "ucrt64/share/doc/expat/changelog",
+        "ucrt64/share/licenses/expat/COPYING"
+      ],
+      "source": "mingw-w64-expat-2.9.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gcc-libs": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gettext-runtime": {
+      "version": "1.0-1",
+      "license": [
+        "spdx:GPL-3.0-or-later AND LGPL-2.1-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/libintl-8.dll",
+        "ucrt64/bin/printf_gettext.exe",
+        "ucrt64/bin/printf_ngettext.exe",
+        "ucrt64/share/licenses/gettext-runtime/COPYING",
+        "ucrt64/share/licenses/gettext-runtime/intl/COPYING.LIB",
+        "ucrt64/share/licenses/gettext-runtime/libasprintf/COPYING",
+        "ucrt64/share/licenses/gettext-runtime/libasprintf/COPYING.LIB"
+      ],
+      "source": "mingw-w64-gettext-1.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-git": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "LICENSE.txt",
+        "ucrt64/bin/git-http-fetch.exe",
+        "ucrt64/bin/git-http-push.exe",
+        "ucrt64/bin/git-receive-pack.exe",
+        "ucrt64/bin/git-remote-http.exe",
+        "ucrt64/bin/git-remote-https.exe",
+        "ucrt64/bin/git-sh-i18n--envsubst.exe",
+        "ucrt64/bin/git-upload-pack.exe",
+        "ucrt64/bin/git.exe",
+        "ucrt64/bin/headless-git.exe",
+        "ucrt64/bin/scalar.exe",
+        "ucrt64/libexec/git-core/git-difftool--helper",
+        "ucrt64/libexec/git-core/git-filter-branch",
+        "ucrt64/libexec/git-core/git-merge-octopus",
+        "ucrt64/libexec/git-core/git-merge-one-file",
+        "ucrt64/libexec/git-core/git-merge-resolve",
+        "ucrt64/libexec/git-core/git-mergetool",
+        "ucrt64/libexec/git-core/git-mergetool--lib",
+        "ucrt64/libexec/git-core/git-quiltimport",
+        "ucrt64/libexec/git-core/git-request-pull",
+        "ucrt64/libexec/git-core/git-sh-i18n",
+        "ucrt64/libexec/git-core/git-sh-setup",
+        "ucrt64/libexec/git-core/git-submodule",
+        "ucrt64/libexec/git-core/git-web--browse",
+        "ucrt64/libexec/git-core/mergetools/araxis",
+        "ucrt64/libexec/git-core/mergetools/bc",
+        "ucrt64/libexec/git-core/mergetools/codecompare",
+        "ucrt64/libexec/git-core/mergetools/deltawalker",
+        "ucrt64/libexec/git-core/mergetools/diffmerge",
+        "ucrt64/libexec/git-core/mergetools/diffuse",
+        "ucrt64/libexec/git-core/mergetools/ecmerge",
+        "ucrt64/libexec/git-core/mergetools/emerge",
+        "ucrt64/libexec/git-core/mergetools/examdiff",
+        "ucrt64/libexec/git-core/mergetools/guiffy",
+        "ucrt64/libexec/git-core/mergetools/gvimdiff",
+        "ucrt64/libexec/git-core/mergetools/kdiff3",
+        "ucrt64/libexec/git-core/mergetools/kompare",
+        "ucrt64/libexec/git-core/mergetools/meld",
+        "ucrt64/libexec/git-core/mergetools/nvimdiff",
+        "ucrt64/libexec/git-core/mergetools/opendiff",
+        "ucrt64/libexec/git-core/mergetools/p4merge",
+        "ucrt64/libexec/git-core/mergetools/smerge",
+        "ucrt64/libexec/git-core/mergetools/tkdiff",
+        "ucrt64/libexec/git-core/mergetools/tortoisemerge",
+        "ucrt64/libexec/git-core/mergetools/vimdiff",
+        "ucrt64/libexec/git-core/mergetools/vscode",
+        "ucrt64/libexec/git-core/mergetools/winmerge",
+        "ucrt64/libexec/git-core/mergetools/xxdiff",
+        "ucrt64/share/bash-completion/completions/git",
+        "ucrt64/share/git-core/templates/description",
+        "ucrt64/share/git-core/templates/hooks/applypatch-msg.sample",
+        "ucrt64/share/git-core/templates/hooks/commit-msg.sample",
+        "ucrt64/share/git-core/templates/hooks/fsmonitor-watchman.sample",
+        "ucrt64/share/git-core/templates/hooks/post-update.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-applypatch.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-commit.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-merge-commit.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-push.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-rebase.sample",
+        "ucrt64/share/git-core/templates/hooks/pre-receive.sample",
+        "ucrt64/share/git-core/templates/hooks/prepare-commit-msg.sample",
+        "ucrt64/share/git-core/templates/hooks/push-to-checkout.sample",
+        "ucrt64/share/git-core/templates/hooks/sendemail-validate.sample",
+        "ucrt64/share/git-core/templates/hooks/update.sample",
+        "ucrt64/share/git-core/templates/info/exclude"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-credential-manager": {
+      "version": "2.9.1-1",
+      "license": [
+        "MIT"
+      ],
+      "files": [
+        "ucrt64/bin/Atlassian.Bitbucket.dll",
+        "ucrt64/bin/Avalonia.Base.dll",
+        "ucrt64/bin/Avalonia.Controls.dll",
+        "ucrt64/bin/Avalonia.DesignerSupport.dll",
+        "ucrt64/bin/Avalonia.Dialogs.dll",
+        "ucrt64/bin/Avalonia.Markup.Xaml.dll",
+        "ucrt64/bin/Avalonia.Markup.dll",
+        "ucrt64/bin/Avalonia.Metal.dll",
+        "ucrt64/bin/Avalonia.MicroCom.dll",
+        "ucrt64/bin/Avalonia.OpenGL.dll",
+        "ucrt64/bin/Avalonia.Remote.Protocol.dll",
+        "ucrt64/bin/Avalonia.Skia.dll",
+        "ucrt64/bin/Avalonia.Themes.Fluent.dll",
+        "ucrt64/bin/Avalonia.Vulkan.dll",
+        "ucrt64/bin/Avalonia.Win32.dll",
+        "ucrt64/bin/Avalonia.dll",
+        "ucrt64/bin/GitHub.dll",
+        "ucrt64/bin/GitLab.dll",
+        "ucrt64/bin/HarfBuzzSharp.dll",
+        "ucrt64/bin/MicroCom.Runtime.dll",
+        "ucrt64/bin/Microsoft.AzureRepos.dll",
+        "ucrt64/bin/Microsoft.Bcl.AsyncInterfaces.dll",
+        "ucrt64/bin/Microsoft.Identity.Client.Broker.dll",
+        "ucrt64/bin/Microsoft.Identity.Client.Extensions.Msal.dll",
+        "ucrt64/bin/Microsoft.Identity.Client.NativeInterop.dll",
+        "ucrt64/bin/Microsoft.Identity.Client.dll",
+        "ucrt64/bin/Microsoft.IdentityModel.Abstractions.dll",
+        "ucrt64/bin/SkiaSharp.dll",
+        "ucrt64/bin/System.Buffers.dll",
+        "ucrt64/bin/System.CommandLine.dll",
+        "ucrt64/bin/System.ComponentModel.Annotations.dll",
+        "ucrt64/bin/System.Diagnostics.DiagnosticSource.dll",
+        "ucrt64/bin/System.Formats.Asn1.dll",
+        "ucrt64/bin/System.IO.FileSystem.AccessControl.dll",
+        "ucrt64/bin/System.Memory.dll",
+        "ucrt64/bin/System.Numerics.Vectors.dll",
+        "ucrt64/bin/System.Runtime.CompilerServices.Unsafe.dll",
+        "ucrt64/bin/System.Security.AccessControl.dll",
+        "ucrt64/bin/System.Security.Cryptography.ProtectedData.dll",
+        "ucrt64/bin/System.Security.Principal.Windows.dll",
+        "ucrt64/bin/System.Text.Encodings.Web.dll",
+        "ucrt64/bin/System.Text.Json.dll",
+        "ucrt64/bin/System.Threading.Tasks.Extensions.dll",
+        "ucrt64/bin/System.ValueTuple.dll",
+        "ucrt64/bin/av_libglesv2.dll",
+        "ucrt64/bin/gcmcore.dll",
+        "ucrt64/bin/git-credential-manager.exe",
+        "ucrt64/bin/git-credential-manager.exe.config",
+        "ucrt64/bin/libHarfBuzzSharp.dll",
+        "ucrt64/bin/libSkiaSharp.dll",
+        "ucrt64/bin/msalruntime.dll",
+        "ucrt64/doc/git-credential-manager/LICENSE",
+        "ucrt64/doc/git-credential-manager/NOTICE",
+        "ucrt64/doc/git-credential-manager/README.md",
+        "ucrt64/share/doc/git-doc/git-credential-manager.html"
+      ],
+      "excluded": true
+    },
+    "mingw-w64-ucrt-x86_64-git-credential-wincred": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "ucrt64/libexec/git-core/git-credential-wincred.exe"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-extra": {
+      "version": "1.1.715.85f886165-1",
+      "license": [
+        "GPL"
+      ],
+      "files": [
+        "etc/gitattributes",
+        "etc/gitconfig",
+        "etc/libexec-moved.txt",
+        "etc/package-versions.txt",
+        "etc/post-install/99-post-install-cleanup.post",
+        "etc/profile.d/bash_profile.sh",
+        "ucrt64/bin/blocked-file-util.exe",
+        "ucrt64/bin/git-askpass.exe",
+        "ucrt64/bin/git-askyesno.exe",
+        "ucrt64/bin/git-credential-helper-selector.exe",
+        "ucrt64/bin/git-update-git-for-windows",
+        "ucrt64/bin/proxy-lookup.exe",
+        "ucrt64/libexec/git-core/git-update",
+        "usr/share/nano/git.nanorc"
+      ],
+      "source": "mingw-w64-git-extra-1.1.715.85f886165-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-for-windows-addons": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "cmd/git-receive-pack.exe",
+        "cmd/git-upload-pack.exe",
+        "cmd/git.exe",
+        "cmd/scalar.exe",
+        "ucrt64/share/doc/git-doc/git-bash.adoc",
+        "ucrt64/share/doc/git-doc/git-bash.html",
+        "ucrt64/share/git/edit-git-bash.exe",
+        "ucrt64/share/git/git-wrapper.exe"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-gui": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-perl": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-send-email": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "ucrt64/share/doc/git-doc/git-send-email.adoc",
+        "ucrt64/share/doc/git-doc/git-send-email.html"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-git-subtree": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "ucrt64/libexec/git-core/git-subtree",
+        "ucrt64/share/doc/git-doc/git-subtree.html"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-gitk": {
+      "version": "2.56.1.1-1",
+      "license": [
+        "GPL2"
+      ],
+      "files": [
+        "ucrt64/share/doc/git-doc/gitk.adoc",
+        "ucrt64/share/doc/git-doc/gitk.html"
+      ],
+      "source": "mingw-w64-git-2.56.1.1-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-libatomic": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libatomic/COPYING.RUNTIME",
+        "ucrt64/share/licenses/libatomic/COPYING3"
+      ],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libffi": {
+      "version": "3.8.0-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libffi/LICENSE"
+      ],
+      "source": "mingw-w64-libffi-3.8.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libgcc": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libgcc/COPYING.RUNTIME",
+        "ucrt64/share/licenses/libgcc/COPYING3"
+      ],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libgomp": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libgomp/COPYING.RUNTIME",
+        "ucrt64/share/licenses/libgomp/COPYING3"
+      ],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libiconv": {
+      "version": "1.19-1",
+      "license": [
+        "spdx:LGPL-2.1-or-later",
+        "documentation:spdx:GPL-3.0-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/libiconv-2.dll",
+        "ucrt64/share/licenses/libiconv/COPYING",
+        "ucrt64/share/licenses/libiconv/COPYING.LIB",
+        "ucrt64/share/licenses/libiconv/README",
+        "ucrt64/share/licenses/libiconv/libcharset/COPYING.LIB"
+      ],
+      "source": "mingw-w64-libiconv-1.19-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libidn2": {
+      "version": "2.3.8-4",
+      "license": [
+        "spdx:GPL-2.0-or-later",
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/libidn2-0.dll"
+      ],
+      "source": "mingw-w64-libidn2-2.3.8-4.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libpsl": {
+      "version": "0.21.5-3",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/libpsl-5.dll",
+        "ucrt64/bin/psl-make-dafsa",
+        "ucrt64/bin/psl.exe",
+        "ucrt64/share/licenses/libpsl/COPYING"
+      ],
+      "source": "mingw-w64-libpsl-0.21.5-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libquadmath": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:LGPL-2.1-or-later AND GFDL-1.2-or-later"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libquadmath/COPYING.LIB"
+      ],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libssh2-wincng": {
+      "version": "1.11.1-2",
+      "license": [
+        "spdx:BSD-3-Clause"
+      ],
+      "files": [
+        "ucrt64/bin/libssh2-1.dll",
+        "ucrt64/share/licenses/libssh2/LICENSE"
+      ],
+      "source": "mingw-w64-libssh2-1.11.1-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libstdc++": {
+      "version": "16.2.0-6",
+      "license": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libstdc++/COPYING.RUNTIME",
+        "ucrt64/share/licenses/libstdc++/COPYING3"
+      ],
+      "source": "mingw-w64-gcc-16.2.0-6.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libtasn1": {
+      "version": "4.21.0-1",
+      "license": [
+        "GPL3, LGPL"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libtasn1/COPYING",
+        "ucrt64/share/licenses/libtasn1/COPYING.LESSERv2"
+      ],
+      "source": "mingw-w64-libtasn1-4.21.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libunistring": {
+      "version": "1.4.2-1",
+      "license": [
+        "spdx:LGPL-3.0-or-later OR GPL-3.0-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/libunistring-5.dll",
+        "ucrt64/share/licenses/libunistring/LICENSE",
+        "ucrt64/share/licenses/libunistring/LICENSE.LIB"
+      ],
+      "source": "mingw-w64-libunistring-1.4.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libwinpthread": {
+      "version": "14.0.0.r536.g7ce22f663-1",
+      "license": [
+        "spdx:MIT AND BSD-3-Clause"
+      ],
+      "files": [
+        "ucrt64/share/licenses/libwinpthread/COPYING"
+      ],
+      "source": "mingw-w64-winpthreads-14.0.0.r536.g7ce22f663-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nghttp2": {
+      "version": "1.70.0-1",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "ucrt64/bin/libnghttp2-14.dll",
+        "ucrt64/share/licenses/nghttp2/COPYING"
+      ],
+      "source": "mingw-w64-nghttp2-1.70.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-openssl": {
+      "version": "3.5.9-1",
+      "license": [
+        "spdx:Apache-2.0"
+      ],
+      "files": [
+        "ucrt64/bin/c_rehash",
+        "ucrt64/bin/libcrypto-3-x64.dll",
+        "ucrt64/bin/libssl-3-x64.dll",
+        "ucrt64/etc/ssl/ct_log_list.cnf",
+        "ucrt64/etc/ssl/ct_log_list.cnf.dist",
+        "ucrt64/etc/ssl/misc/CA.pl",
+        "ucrt64/etc/ssl/misc/tsget",
+        "ucrt64/etc/ssl/misc/tsget.pl",
+        "ucrt64/etc/ssl/openssl.cnf",
+        "ucrt64/etc/ssl/openssl.cnf.dist",
+        "ucrt64/lib/engines-3/capi.dll",
+        "ucrt64/lib/engines-3/loader_attic.dll",
+        "ucrt64/lib/engines-3/padlock.dll",
+        "ucrt64/lib/ossl-modules/legacy.dll",
+        "ucrt64/share/licenses/openssl/LICENSE"
+      ],
+      "source": "mingw-w64-openssl-3.5.9-1.src.tar.gz"
+    },
+    "mingw-w64-ucrt-x86_64-pcre2": {
+      "version": "10.49-1",
+      "license": [
+        "spdx:BSD-3-Clause"
+      ],
+      "files": [
+        "ucrt64/bin/libpcre2-8-0.dll",
+        "ucrt64/bin/pcre2-config",
+        "ucrt64/share/licenses/pcre2/COPYING",
+        "ucrt64/share/licenses/pcre2/LICENCE.md"
+      ],
+      "source": "mingw-w64-pcre2-10.49-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-zlib": {
+      "version": "1.3.2-3",
+      "license": [
+        "spdx:Zlib"
+      ],
+      "files": [
+        "ucrt64/bin/zlib1.dll",
+        "ucrt64/share/licenses/zlib/LICENSE"
+      ],
+      "source": "mingw-w64-zlib-1.3.2-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-zstd": {
+      "version": "1.5.7-2",
+      "license": [
+        "spdx:BSD-3-Clause OR GPL-2.0-or-later"
+      ],
+      "files": [
+        "ucrt64/bin/libzstd.dll",
+        "ucrt64/share/licenses/zstd/LICENSE"
+      ],
+      "source": "mingw-w64-zstd-1.5.7-2.src.tar.zst"
+    },
+    "mpfr": {
+      "version": "4.2.2-1",
+      "license": [
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "files": [
+        "usr/bin/msys-mpfr-6.dll"
+      ],
+      "source": "mpfr-4.2.2-1.src.tar.zst"
+    },
+    "msys2-runtime": {
+      "version": "3.6.10-4",
+      "license": [
+        "GPL"
+      ],
+      "files": [
+        "usr/bin/chattr.exe",
+        "usr/bin/cygwin-console-helper.exe",
+        "usr/bin/gencat.exe",
+        "usr/bin/getfacl.exe",
+        "usr/bin/gmondump.exe",
+        "usr/bin/lsattr.exe",
+        "usr/bin/msys-2.0.dll",
+        "usr/bin/newgrp.exe",
+        "usr/bin/profiler.exe",
+        "usr/libexec/getprocaddr32.exe",
+        "usr/libexec/getprocaddr64.exe"
+      ],
+      "source": "msys2-runtime-3.6.10-4.src.tar.gz"
+    },
+    "ncurses": {
+      "version": "6.6-2",
+      "license": [
+        "spdx:MIT"
+      ],
+      "files": [
+        "usr/bin/msys-ncursesw6.dll",
+        "usr/share/licenses/ncurses/LICENSE"
+      ],
+      "source": "ncurses-6.6-2.src.tar.zst"
+    },
+    "openssh": {
+      "version": "10.6p1-1",
+      "license": [
+        "custom:BSD"
+      ],
+      "files": [
+        "etc/ssh/moduli",
+        "etc/ssh/ssh_config",
+        "etc/ssh/sshd_config",
+        "usr/bin/ssh-add.exe",
+        "usr/bin/ssh-agent.exe",
+        "usr/bin/ssh.exe",
+        "usr/lib/ssh/ssh-keysign.exe",
+        "usr/lib/ssh/ssh-pkcs11-helper.exe",
+        "usr/lib/ssh/ssh-sk-helper.exe",
+        "usr/share/licenses/openssh/LICENCE"
+      ],
+      "source": "openssh-10.6p1-1.src.tar.gz"
+    },
+    "openssl": {
+      "version": "3.5.9-1",
+      "license": [
+        "spdx:Apache-2.0"
+      ],
+      "files": [
+        "usr/ssl/ct_log_list.cnf",
+        "usr/ssl/ct_log_list.cnf.dist",
+        "usr/ssl/openssl.cnf",
+        "usr/ssl/openssl.cnf.dist"
+      ],
+      "source": "openssl-3.5.9-1.src.tar.gz"
+    },
+    "rebase": {
+      "version": "4.5.0-5",
+      "license": [
+        "custom"
+      ],
+      "files": [
+        "usr/bin/rebase.exe",
+        "usr/bin/rebaseall"
+      ],
+      "source": "rebase-4.5.0-5.src.tar.zst"
+    },
+    "sed": {
+      "version": "4.9-1",
+      "license": [
+        "GPL3"
+      ],
+      "files": [
+        "usr/bin/sed.exe"
+      ],
+      "source": "sed-4.9-1.src.tar.zst"
+    },
+    "util-linux": {
+      "version": "2.40.2-2",
+      "license": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "files": [
+        "usr/bin/getopt.exe"
+      ],
+      "source": "util-linux-2.40.2-2.src.tar.zst"
+    },
+    "zlib": {
+      "version": "1.3.2-1",
+      "license": [
+        "custom"
+      ],
+      "files": [
+        "usr/bin/msys-z.dll",
+        "usr/share/licenses/zlib/LICENSE"
+      ],
+      "source": "zlib-1.3.2-1.src.tar.zst"
+    }
+  },
+  "docx2txt_crates": {
+    "adler2": {
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "source": "adler2-2.0.1.crate"
+    },
+    "arbitrary": {
+      "version": "1.4.2",
+      "license": "MIT OR Apache-2.0",
+      "source": "arbitrary-1.4.2.crate"
+    },
+    "bumpalo": {
+      "version": "3.20.2",
+      "license": "MIT OR Apache-2.0",
+      "source": "bumpalo-3.20.2.crate"
+    },
+    "cfg-if": {
+      "version": "1.0.4",
+      "license": "MIT OR Apache-2.0",
+      "source": "cfg-if-1.0.4.crate"
+    },
+    "crc32fast": {
+      "version": "1.5.0",
+      "license": "MIT OR Apache-2.0",
+      "source": "crc32fast-1.5.0.crate"
+    },
+    "crossbeam-utils": {
+      "version": "0.8.21",
+      "license": "MIT OR Apache-2.0",
+      "source": "crossbeam-utils-0.8.21.crate"
+    },
+    "derive_arbitrary": {
+      "version": "1.4.2",
+      "license": "MIT OR Apache-2.0",
+      "source": "derive_arbitrary-1.4.2.crate"
+    },
+    "displaydoc": {
+      "version": "0.2.5",
+      "license": "MIT OR Apache-2.0",
+      "source": "displaydoc-0.2.5.crate"
+    },
+    "equivalent": {
+      "version": "1.0.2",
+      "license": "Apache-2.0 OR MIT",
+      "source": "equivalent-1.0.2.crate"
+    },
+    "flate2": {
+      "version": "1.1.9",
+      "license": "MIT OR Apache-2.0",
+      "source": "flate2-1.1.9.crate"
+    },
+    "hashbrown": {
+      "version": "0.16.1",
+      "license": "MIT OR Apache-2.0",
+      "source": "hashbrown-0.16.1.crate"
+    },
+    "indexmap": {
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "source": "indexmap-2.13.0.crate"
+    },
+    "log": {
+      "version": "0.4.29",
+      "license": "MIT OR Apache-2.0",
+      "source": "log-0.4.29.crate"
+    },
+    "memchr": {
+      "version": "2.8.0",
+      "license": "Unlicense OR MIT",
+      "source": "memchr-2.8.0.crate"
+    },
+    "miniz_oxide": {
+      "version": "0.8.9",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "source": "miniz_oxide-0.8.9.crate"
+    },
+    "proc-macro2": {
+      "version": "1.0.106",
+      "license": "MIT OR Apache-2.0",
+      "source": "proc-macro2-1.0.106.crate"
+    },
+    "quote": {
+      "version": "1.0.45",
+      "license": "MIT OR Apache-2.0",
+      "source": "quote-1.0.45.crate"
+    },
+    "simd-adler32": {
+      "version": "0.3.9",
+      "license": "MIT",
+      "source": "simd-adler32-0.3.9.crate"
+    },
+    "syn": {
+      "version": "2.0.117",
+      "license": "MIT OR Apache-2.0",
+      "source": "syn-2.0.117.crate"
+    },
+    "thiserror": {
+      "version": "2.0.18",
+      "license": "MIT OR Apache-2.0",
+      "source": "thiserror-2.0.18.crate"
+    },
+    "thiserror-impl": {
+      "version": "2.0.18",
+      "license": "MIT OR Apache-2.0",
+      "source": "thiserror-impl-2.0.18.crate"
+    },
+    "unicode-ident": {
+      "version": "1.0.24",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "source": "unicode-ident-1.0.24.crate"
+    },
+    "zip": {
+      "version": "2.4.2",
+      "license": "MIT",
+      "source": "zip-2.4.2.crate"
+    },
+    "zopfli": {
+      "version": "0.8.3",
+      "license": "Apache-2.0",
+      "source": "zopfli-0.8.3.crate"
+    }
+  },
+  "docx2txt_rust_std": "mingw-w64-rust-1.94.1-1.src.tar.zst",
+  "sources": {
+    "adler2-2.0.1.crate": {
+      "url": "https://static.crates.io/crates/adler2/adler2-2.0.1.crate",
+      "sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
+    },
+    "arbitrary-1.4.2.crate": {
+      "url": "https://static.crates.io/crates/arbitrary/arbitrary-1.4.2.crate",
+      "sha256": "c3d036a3c4ab069c7b410a2ce876bd74808d2d0888a82667669f8e783a898bf1"
+    },
+    "bash-5.3.015-2.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-08-20T13-55-07.365148200Z/bash-5.3.015-2.src.tar.gz",
+      "sha256": "817a480aa08f0f112af9496a9335d3a48f4c479ef5e1b1740df6dcc76670d94a"
+    },
+    "bumpalo-3.20.2.crate": {
+      "url": "https://static.crates.io/crates/bumpalo/bumpalo-3.20.2.crate",
+      "sha256": "5d20789868f4b01b2f2caec9f5c4e0213b41e3e5702a50157d699ae31ced2fcb"
+    },
+    "cfg-if-1.0.4.crate": {
+      "url": "https://static.crates.io/crates/cfg-if/cfg-if-1.0.4.crate",
+      "sha256": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+    },
+    "coreutils-8.32-5.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/coreutils-8.32-5.src.tar.zst",
+      "sha256": "2b8689413bc50367a9995adf50ea84cd3caaff0ec68a8f32d8328842c3f83835"
+    },
+    "crc32fast-1.5.0.crate": {
+      "url": "https://static.crates.io/crates/crc32fast/crc32fast-1.5.0.crate",
+      "sha256": "9481c1c90cbf2ac953f07c8d4a58aa3945c425b7185c9154d67a65e4230da511"
+    },
+    "crossbeam-utils-0.8.21.crate": {
+      "url": "https://static.crates.io/crates/crossbeam-utils/crossbeam-utils-0.8.21.crate",
+      "sha256": "d0a5c400df2834b80a4c3327b3aad3a4c4cd4de0629063962b03235697506a28"
+    },
+    "dash-0.5.13.5-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/dash-0.5.13.5-1.src.tar.zst",
+      "sha256": "fd6a1d82f3eb628b16d4405ce36812c2828063864cbd79c556b54a728c908fef"
+    },
+    "derive_arbitrary-1.4.2.crate": {
+      "url": "https://static.crates.io/crates/derive_arbitrary/derive_arbitrary-1.4.2.crate",
+      "sha256": "1e567bd82dcff979e4b03460c307b3cdc9e96fde3d73bed1496d2bc75d9dd62a"
+    },
+    "diffutils-3.12-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/diffutils-3.12-1.src.tar.zst",
+      "sha256": "474c4a3528a2afbb8d9608c65ad1bdbbd81ff42c143a438d7d56272a61b1bfac"
+    },
+    "displaydoc-0.2.5.crate": {
+      "url": "https://static.crates.io/crates/displaydoc/displaydoc-0.2.5.crate",
+      "sha256": "97369cbbc041bc366949bc74d34658d6cda5621039731c6310521892a3a20ae0"
+    },
+    "equivalent-1.0.2.crate": {
+      "url": "https://static.crates.io/crates/equivalent/equivalent-1.0.2.crate",
+      "sha256": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
+    },
+    "filesystem-2026.10.17-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/filesystem-2026.10.17-1.src.tar.zst",
+      "sha256": "969d2c0e10fa824ab0524c11cfe2c389891d44ef83b709ee86d9ec12dd75df81"
+    },
+    "findutils-4.11.0-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/findutils-4.11.0-2.src.tar.zst",
+      "sha256": "92edf442f61f8873318811a688ba327a0d2878a63a9ed21992b5cce12b0ae146"
+    },
+    "flate2-1.1.9.crate": {
+      "url": "https://static.crates.io/crates/flate2/flate2-1.1.9.crate",
+      "sha256": "843fba2746e448b37e26a819579957415c8cef339bf08564fe8b7ddbd959573c"
+    },
+    "gawk-5.4.1-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/gawk-5.4.1-1.src.tar.zst",
+      "sha256": "d8b8cdd6cbf72431c02cb26cf92174aca5b6f1b7791aaf29fa3a11d205a66b39"
+    },
+    "gcc-16.2.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/gcc-16.2.0-1.src.tar.zst",
+      "sha256": "19c927f27da78aad25a449a4e6e3bfe8650541cc09ac2e701a4ec4d7e61137b9"
+    },
+    "gettext-0.22.5-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/gettext-0.22.5-1.src.tar.zst",
+      "sha256": "e07a0b3e6716aae86dc0edd2dcdc8864731d56051345592b53659a3840ccfbd8"
+    },
+    "gmp-6.3.0-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/gmp-6.3.0-2.src.tar.zst",
+      "sha256": "02356ca25ce362edb883ce7c060050de2cec5f2b1227a1c56ef7c0a0f99ff667"
+    },
+    "grep-1~3.0-7.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/grep-1~3.0-7.src.tar.zst",
+      "sha256": "acba43b9b2c3eb393f9a75d02a1eca34fa23d959541150a7ac4ffbafce3cae4e"
+    },
+    "hashbrown-0.16.1.crate": {
+      "url": "https://static.crates.io/crates/hashbrown/hashbrown-0.16.1.crate",
+      "sha256": "841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100"
+    },
+    "heimdal-7.8.0-5.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2025-02-17T20-04-24.273150900Z/heimdal-7.8.0-5.src.tar.gz",
+      "sha256": "9bf650e24464480f5af217b47091f77b3a3a782cef948b546c1c9a48a6669888"
+    },
+    "indexmap-2.13.0.crate": {
+      "url": "https://static.crates.io/crates/indexmap/indexmap-2.13.0.crate",
+      "sha256": "7714e70437a7dc3ac8eb7e6f8df75fd8eb422675fc7678aff7364301092b1017"
+    },
+    "libcbor-0.11.0-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2024-02-05T16-30-39.000Z/libcbor-0.11.0-1.src.tar.gz",
+      "sha256": "63bce3f2d476c3551c9fd08e0c80475711cfc2b4a192a07f8b9869b2127240a1"
+    },
+    "libfido2-1.15.0-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2024-06-14T09-31-36.000Z/libfido2-1.15.0-1.src.tar.gz",
+      "sha256": "bf12ccd31a868bfb20a66cbfb7147b9d683bc31f30dca30ad70f38d6e935300e"
+    },
+    "libiconv-1.19-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/libiconv-1.19-1.src.tar.zst",
+      "sha256": "5a8bcd3242e2be94fffd9f03fadcda8d9fd64047430050c5cbd214cd3bf7f0a7"
+    },
+    "libxcrypt-4.5.2-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/libxcrypt-4.5.2-1.src.tar.zst",
+      "sha256": "dc3e44cea067417ff61c25c981d7d58bb0f343b824ba10fd2a0a3b8badc55746"
+    },
+    "log-0.4.29.crate": {
+      "url": "https://static.crates.io/crates/log/log-0.4.29.crate",
+      "sha256": "5e5032e24019045c762d3c0f28f5b6b8bbf38563a65908389bf7978758920897"
+    },
+    "memchr-2.8.0.crate": {
+      "url": "https://static.crates.io/crates/memchr/memchr-2.8.0.crate",
+      "sha256": "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79"
+    },
+    "mingw-w64-brotli-1.2.1-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-brotli-1.2.1-1.src.tar.zst",
+      "sha256": "3dfc69b88a111ef4809928e81d4cb650ea9c7ba5da4ebd1bf28d6effdeeb6bd6"
+    },
+    "mingw-w64-ca-certificates-20260816-3.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-ca-certificates-20260816-3.src.tar.zst",
+      "sha256": "fe6b17eea64afccd14e0f70f5e45742374934f646fc9f7a5a175595a1ef88d5a"
+    },
+    "mingw-w64-curl-8.23.0-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-10-15T16-10-28.300057100Z/mingw-w64-curl-8.23.0-1.src.tar.gz",
+      "sha256": "9ce76c7fd71c214d216cb546dfa5fda8fd6ff43a2e274bc0ee34f85ae2d4e309"
+    },
+    "mingw-w64-docx2txt-rs-0.2.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-docx2txt-rs-0.2.0-1.src.tar.zst",
+      "sha256": "b65fbfd8b785f0e9df84a173cd257654f04b4aa6d83602d39f8097e19b35b31d"
+    },
+    "mingw-w64-expat-2.9.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-expat-2.9.0-1.src.tar.zst",
+      "sha256": "014a4b1949f65f053a9774712994db89fea290516f1c1849bbbbf7316ee1606b"
+    },
+    "mingw-w64-gcc-16.2.0-6.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-6.src.tar.zst",
+      "sha256": "a901d8afb78438abcff9ed020cd9aa9431db76de1992171c2454c3c07ad289e8"
+    },
+    "mingw-w64-gettext-1.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gettext-1.0-1.src.tar.zst",
+      "sha256": "cca0d0c8f60353faccc5ad40405240014e4a7ccc8b1c6ca9f4626aef3097d26e"
+    },
+    "mingw-w64-git-2.56.1.1-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/mingw-w64-git-2.56.1.1-1.src.tar.gz",
+      "sha256": "2a0769d21e3e3cec9216ddca920fe7d7efe274e7d1c14882003a2ce7d674c7b4"
+    },
+    "mingw-w64-git-extra-1.1.715.85f886165-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-09-10T22-57-20.747747200Z/mingw-w64-git-extra-1.1.715.85f886165-1.src.tar.gz",
+      "sha256": "a17b18ebe09ba357c798f8963497fd8086e4cc8a5f889e9a351a614d038cf331"
+    },
+    "mingw-w64-libffi-3.8.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libffi-3.8.0-1.src.tar.zst",
+      "sha256": "641ea78ce0333839eab5262656f03fdcfd8496d7388bd7b27e4f0638aeed9adf"
+    },
+    "mingw-w64-libiconv-1.19-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19-1.src.tar.zst",
+      "sha256": "74428280c17094da5b702c29b2e1a0abae59556ea5dfdd65705cc8ccc1e000fb"
+    },
+    "mingw-w64-libidn2-2.3.8-4.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libidn2-2.3.8-4.src.tar.zst",
+      "sha256": "cd83e8514fbeb6a4499299b88691b9b9ecc3114cca1e2be4f6c54aab6ae9ddd0"
+    },
+    "mingw-w64-libpsl-0.21.5-3.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libpsl-0.21.5-3.src.tar.zst",
+      "sha256": "102b4ab4c60322162e808c5c81f545438c346c659e8fb63e0851066f07a0e76b"
+    },
+    "mingw-w64-libssh2-1.11.1-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libssh2-1.11.1-2.src.tar.zst",
+      "sha256": "bb78f8354441190221ece18a96c09f631fe02648f5dd7d1e247ae8d00a9fea5f"
+    },
+    "mingw-w64-libtasn1-4.21.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libtasn1-4.21.0-1.src.tar.zst",
+      "sha256": "c626129c5131eef0a45c736274f0844747605a105161cc0f7d39f6e1c70ed0ff"
+    },
+    "mingw-w64-libunistring-1.4.2-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libunistring-1.4.2-1.src.tar.zst",
+      "sha256": "a5bafb360d5c13c5c52ef071d5a8288ce2345346b902f20ed6e9322766ec60eb"
+    },
+    "mingw-w64-nghttp2-1.70.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-nghttp2-1.70.0-1.src.tar.zst",
+      "sha256": "a2159c7fc94daa3dd052919bcb927db5736bbaa99c3753345e0523fcb7c9f384"
+    },
+    "mingw-w64-openssl-3.5.9-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-09-30T09-24-18.347486000Z/mingw-w64-openssl-3.5.9-1.src.tar.gz",
+      "sha256": "479e68e9cfaa11d5c0371c9bd92857bf29d2704bd4d57eac133f36466d9eba9b"
+    },
+    "mingw-w64-pcre2-10.49-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-pcre2-10.49-1.src.tar.zst",
+      "sha256": "b02f0d5070b7d7f6db5c8ba9b009f28c1a07b9b52aaf7964dc0c8b098e4088d1"
+    },
+    "mingw-w64-rust-1.94.1-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-rust-1.94.1-1.src.tar.zst",
+      "sha256": "50cae97049183807d28f92f31af4ae09a5a4e53148ee2efd66271024f9cdd22a"
+    },
+    "mingw-w64-winpthreads-14.0.0.r536.g7ce22f663-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-winpthreads-14.0.0.r536.g7ce22f663-1.src.tar.zst",
+      "sha256": "c975d6ec8bcdaeb476f0e8d4874a4269dacb4bbf68c97effcb61efe2ea2503f2"
+    },
+    "mingw-w64-zlib-1.3.2-3.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.3.2-3.src.tar.zst",
+      "sha256": "4b7839ab2826d3e3d27fe46150d2180a1f561f4d03c9e82aeb4b056180561f00"
+    },
+    "mingw-w64-zstd-1.5.7-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zstd-1.5.7-2.src.tar.zst",
+      "sha256": "306797282df799e95d550e6d0bb4b0a7b848027b8e13893a24236e060837c217"
+    },
+    "miniz_oxide-0.8.9.crate": {
+      "url": "https://static.crates.io/crates/miniz_oxide/miniz_oxide-0.8.9.crate",
+      "sha256": "1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316"
+    },
+    "mpfr-4.2.2-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/mpfr-4.2.2-1.src.tar.zst",
+      "sha256": "e0c56e3af3819471e74dd37e32660e4eb8f58761c4d214dabd2d62f57c548869"
+    },
+    "msys2-runtime-3.6.10-4.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-09-28T10-53-27.205004700Z/msys2-runtime-3.6.10-4.src.tar.gz",
+      "sha256": "3dae788aee6bf5244f124aa7e0a04328e6585d92ed1826bb510f23aefbc40a1e"
+    },
+    "ncurses-6.6-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/ncurses-6.6-2.src.tar.zst",
+      "sha256": "f5df12bd297e6b6930e2aa68e8014347b2193592645d93acce6774e05cbf15e6"
+    },
+    "openssh-10.6p1-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-10-06T21-47-39.107137000Z/openssh-10.6p1-1.src.tar.gz",
+      "sha256": "891deb18da3bd620d2c8fdada6c5d1e9b637f2a6344b5b4a9dc39d50de2068ae"
+    },
+    "openssl-3.5.9-1.src.tar.gz": {
+      "url": "https://github.com/git-for-windows/pacman-repo/releases/download/2026-09-30T08-56-50.408104900Z/openssl-3.5.9-1.src.tar.gz",
+      "sha256": "017077b0addd68b9d8aee34bd013e55746f822e7bd67833c07bc399c9e56e336"
+    },
+    "pcre-8.45-5.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/pcre-8.45-5.src.tar.zst",
+      "sha256": "f7104aa31f29655689b404ead9923332e2fa6aadfe97c060d0dfc02f4661d6b5"
+    },
+    "proc-macro2-1.0.106.crate": {
+      "url": "https://static.crates.io/crates/proc-macro2/proc-macro2-1.0.106.crate",
+      "sha256": "8fd00f0bb2e90d81d1044c2b32617f68fcb9fa3bb7640c23e9c748e53fb30934"
+    },
+    "quote-1.0.45.crate": {
+      "url": "https://static.crates.io/crates/quote/quote-1.0.45.crate",
+      "sha256": "41f2619966050689382d2b44f664f4bc593e129785a36d6ee376ddf37259b924"
+    },
+    "readline-8.3.006-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/readline-8.3.006-1.src.tar.zst",
+      "sha256": "9ddb3eb989f6ad7d696ce5a2d92322b33a20056b293e3c4fc4f6cc568a320640"
+    },
+    "rebase-4.5.0-5.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/rebase-4.5.0-5.src.tar.zst",
+      "sha256": "5e9c24c35a881888c045aa04b676f79d238e870a7391f595665e9bd9d26b09c9"
+    },
+    "sed-4.9-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/sed-4.9-1.src.tar.zst",
+      "sha256": "a9686da7c1f3cb2ba7ae5f20f30d9ef38f7bba993f9c777b43bd13c7fbd7cc58"
+    },
+    "simd-adler32-0.3.9.crate": {
+      "url": "https://static.crates.io/crates/simd-adler32/simd-adler32-0.3.9.crate",
+      "sha256": "703d5c7ef118737c72f1af64ad2f6f8c5e1921f818cdcb97b8fe6fc69bf66214"
+    },
+    "sqlite-3.54.0-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/sqlite-3.54.0-1.src.tar.zst",
+      "sha256": "e696013ca93e134622b20caa26a4336f382dda932b6ed432f2fa7c67ce7829b0"
+    },
+    "syn-2.0.117.crate": {
+      "url": "https://static.crates.io/crates/syn/syn-2.0.117.crate",
+      "sha256": "e665b8803e7b1d2a727f4023456bbbbe74da67099c585258af0ad9c5013b9b99"
+    },
+    "thiserror-2.0.18.crate": {
+      "url": "https://static.crates.io/crates/thiserror/thiserror-2.0.18.crate",
+      "sha256": "4288b5bcbc7920c07a1149a35cf9590a2aa808e0bc1eafaade0b80947865fbc4"
+    },
+    "thiserror-impl-2.0.18.crate": {
+      "url": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.18.crate",
+      "sha256": "ebc4ee7f67670e9b64d05fa4253e753e016c6c95ff35b89b7941d6b856dec1d5"
+    },
+    "unicode-ident-1.0.24.crate": {
+      "url": "https://static.crates.io/crates/unicode-ident/unicode-ident-1.0.24.crate",
+      "sha256": "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+    },
+    "util-linux-2.40.2-2.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/util-linux-2.40.2-2.src.tar.zst",
+      "sha256": "ea018e116866c0e2d9a3d6cee3f0d09801e6725789b6f99fd1979dfc7a68b703"
+    },
+    "zip-2.4.2.crate": {
+      "url": "https://static.crates.io/crates/zip/zip-2.4.2.crate",
+      "sha256": "fabe6324e908f85a1c52063ce7aa26b68dcb7eb6dbc83a2d148403c9bc3eba50"
+    },
+    "zlib-1.3.2-1.src.tar.zst": {
+      "url": "https://repo.msys2.org/msys/sources/zlib-1.3.2-1.src.tar.zst",
+      "sha256": "b3ec151674ce25015b16b28394d679ac0eedee03d02be33f93367c3a2b4d426d"
+    },
+    "zopfli-0.8.3.crate": {
+      "url": "https://static.crates.io/crates/zopfli/zopfli-0.8.3.crate",
+      "sha256": "f05cd8797d63865425ff89b5c4a48804f35ba0ce8d125800027ad6017d2b5249"
+    }
+  }
+}
